@@ -15,3 +15,9 @@ Example lines that should be in your HTML source code.
 {{{<script src="lib/d3.v2.js"></script>}}}
 
 {{{<script src="src/nv.d3.js"></script>}}}
+
+**Chart Instantiation**
+
+**General Chart Functions**
+
+**Chart-specific information**
