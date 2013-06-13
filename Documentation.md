@@ -1,6 +1,4 @@
-Documentation
-
-**NVD3 Installation**
+##NVD3 Installation
 
 Download nv.d3.js and src/nv.d3.css.  You will also need the D3.js library, so download that from http://d3js.org/ or lib/d3.v2.js.
 
@@ -10,14 +8,14 @@ Download nv.d3.js and src/nv.d3.css.  You will also need the D3.js library, so d
 
 Example lines that should be in your HTML source code.
 
-{{{<link href="styles/nv.d3.css" rel="stylesheet" type="text/css">}}}
+        <link href="styles/nv.d3.css" rel="stylesheet" type="text/css">
 
-{{{<script src="lib/d3.v2.js"></script>}}}
+        <script src="lib/d3.v2.js"></script>
 
-{{{<script src="src/nv.d3.js"></script>}}}
+        <script src="src/nv.d3.js"></script>
 
-**Chart Instantiation**
+##Chart Instantiation
 
-**General Chart Functions**
+##General Chart Functions
 
-**Chart-specific information**
+##Chart-specific information
