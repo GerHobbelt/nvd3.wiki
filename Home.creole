@@ -1,4 +1,4 @@
-NVD3 Documentation
+Documentation
 
 **NVD3 Installation**
 
