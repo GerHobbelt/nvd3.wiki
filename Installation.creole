@@ -1,6 +1,6 @@
-Welcome to the nvd3 wiki!
+NVD3 Documentation
 
-**NVD3 Installation Instructions**
+**NVD3 Installation**
 
 Download nv.d3.js and src/nv.d3.css.  You will also need the D3.js library, so download that from http://d3js.org/ or lib/d3.v2.js.
 
@@ -15,6 +15,3 @@ Example lines that should be in your HTML source code.
 {{{<script src="lib/d3.v2.js"></script>}}}
 
 {{{<script src="src/nv.d3.js"></script>}}}
-
-
-Now you are ready to use NVD3!
