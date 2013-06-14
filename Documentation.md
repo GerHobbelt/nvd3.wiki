@@ -14,6 +14,13 @@ Example lines that should be in your HTML source code.
 
         <script src="src/nv.d3.js"></script>
 
+Python & Django-wrapped versions available:  
+https://github.com/areski/python-nvd3  
+https://github.com/areski/django-nvd3  
+
+R package version available:  
+http://ramnathv.github.io/rCharts/r2js/
+
 ##Chart Instantiation
 
 ##General Chart Functions
