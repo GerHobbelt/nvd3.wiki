@@ -1,6 +1,5 @@
 ##General Chart Functions
 
----
 chart.<b>margin</b>({values})  
 
 Defines the margin (in pixels) around a chart. Pass an object containing the values  
