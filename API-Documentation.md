@@ -1,3 +1,19 @@
+##Global Object Functions
+
+
+nv.<b>addGraph</b>({factory})
+
+Constructs a new graph using the given factory method
+
+```javascript
+nv.addGraph(function(){
+  var chart = nv.models.lineChart();
+  //...
+  d3.select("svg").call(chart);
+  return chart;
+});
+```
+
 ##General Chart Functions
 
 chart.<b>margin</b>({values})  
