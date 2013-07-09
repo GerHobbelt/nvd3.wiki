@@ -1,8 +1,11 @@
 ##Global Object Functions
 
-nv.<b>addGraph</b>( factory() )
+nv.<b>addGraph</b>( generator(), callback() )  
+nv.<b>addGraph</b>( { generate: generator(), callback: callback() } )
 
-Constructs a new graph using the given factory method
+Schedules a new graph to be rendered using the given generator method. The callback argument is optional.
+
+**FIXME:** When is it called back? Does it get any arguments?
 
 ```javascript
 nv.addGraph(function(){
