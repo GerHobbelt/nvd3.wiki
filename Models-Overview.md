@@ -7,6 +7,7 @@
 ##Model Components
 
 ### Legend
+(being able to add a label would be nice)
 
 ### Axis
 
