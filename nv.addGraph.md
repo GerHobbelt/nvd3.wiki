@@ -1,5 +1,3 @@
-# nv.addGraph
-
 nv.<b>addGraph</b>( generator(), callback() )  
 nv.<b>addGraph</b>( { generate: generator(), callback: callback() } )
 
