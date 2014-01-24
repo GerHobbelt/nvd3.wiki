@@ -60,11 +60,11 @@ Defines the margin (in pixels) around a chart. Pass an object containing keys an
 
 ### <a name="chart_showXAxis" href="API-Documentation#wiki-chart_showXAxis">#</a> chart.<b>showXAxis</b>( true | false )
 
-Accepts a boolean `true` or `false` value. Shows or hides values along the _X_ or horizontal axis.
+Accepts a boolean `true` or `false` value. Shows or hides values and tick marks along the _X_ or horizontal axis.
 
 ### <a name="chart_showYAxis" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>showYAxis</b>( true | false )
 
-Accepts a boolean `true` or `false` value. Shows or hides values along the _Y_ or vertical axis.
+Accepts a boolean `true` or `false` value. Shows or hides values and tick marks along the _Y_ or vertical axis.
  
 ### <a name="chart_width" href="API-Documentation#wiki-chart_width">#</a> chart.<b>width</b>( value )
 
