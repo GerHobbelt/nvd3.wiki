@@ -45,19 +45,32 @@
 
 ## Common Chart Functions
 
-### chart.<b>margin</b>( {values} )  
+### <a name="chart_color" href="API-Documentation#wiki-chart_color">#</a> chart.<b>color</b>( [values] )  
+
+Defines the colors used for chart elements where <i>values</i> is an array of rgb, rgba, hex, or string color values. The colors will repeat if there are more chart elements than colors.
+
+###  <a name="chart_height" href="API-Documentation#wiki-chart_height">#</a> chart.<b>height</b>( value )  
+
+See [chart.width](#wiki-chart_width)
+### <a name="chart_margin" href="API-Documentation#wiki-chart_margin">#</a> chart.<b>margin</b>( {values} )  
 
 Defines the margin (in pixels) around a chart. Pass an object containing keys and values.  
 
     chart.margin({top:10, right:10, bottom:10, left:10})  
 
-### chart.<b>width</b>( value ) and chart.<b>height</b>( value )  
+### <a name="chart_showXAxis" href="API-Documentation#wiki-chart_showXAxis">#</a> chart.<b>showXAxis</b>( true | false )
 
-Defines the width or height of the chart (without margins) in pixels as rendered in the SVG document, not the width of the SVG document, itself.  
+Accepts a boolean `true` or `false` value. Shows or hides values along the _X_ or horizontal axis.
+
+### <a name="chart_showYAxis" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>showYAxis</b>( true | false )
+
+Accepts a boolean `true` or `false` value. Shows or hides values along the _Y_ or vertical axis.
+ 
+### <a name="chart_width" href="API-Documentation#wiki-chart_width">#</a> chart.<b>width</b>( value )
+
+Defines the width (or height in the case of `chart.height`) of the chart (without margins) in pixels as rendered in the SVG document, not the width of the SVG document, itself.  
 
     chart.width(960)  
     chart.height(720)  
 
-### chart.<b>color</b>( [values] )  
 
-Defines the colors used for chart elements where <i>values</i> is an array of rgb, rgba, hex, or string color values. The colors will repeat if there are more chart elements than colors.
