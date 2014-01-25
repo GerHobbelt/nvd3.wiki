@@ -47,7 +47,7 @@
 
 ### <a name="chart_color" href="API-Documentation#wiki-chart_color">#</a> chart.<b>color</b>( [values] )  
 
-Defines the colors used for chart elements where <i>values</i> is an array of rgb, rgba, hex, or string color values. The colors will repeat if there are more chart elements than colors.
+Defines the colors used for chart elements where <i>values</i> is an array of valid CSS or SVG color values. These may be rgb(), rgba(), hsl(), hsla(), hex, or string color values. The colors will repeat if there are more chart elements than colors.
 
 ###  <a name="chart_height" href="API-Documentation#wiki-chart_height">#</a> chart.<b>height</b>( value )  
 
