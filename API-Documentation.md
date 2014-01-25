@@ -58,6 +58,17 @@ Defines the margin (in pixels) around a chart. Pass an object containing keys an
 
     chart.margin({top:10, right:10, bottom:10, left:10})  
 
+### <a name="chart_options" href="API-Documentation#wiki-chart_options">#</a> chart.<b>options</b>({key: value})
+
+Accepts an object of settings as its sole parameter. Settings correspond to chart functions. Example usage:
+
+```javascript
+var options = {
+    showControls: true,
+    showLegend: false
+}
+chart.options(options);
+```
 ### <a name="chart_showXAxis" href="API-Documentation#wiki-chart_showXAxis">#</a> chart.<b>showXAxis</b>( true | false )
 
 Accepts a boolean `true` or `false` value. Shows or hides values and tick marks along the _X_ or horizontal axis.
