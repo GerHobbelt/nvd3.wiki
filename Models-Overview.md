@@ -22,7 +22,7 @@ Multi Bar Horizontal Chart | nv.models.multiBarHorizontalChart | |
 Multi Bar Time Series Chart | nv.models.multiBarTimeSeriesChart | |
 Pie Chart | nv.models.pie | |
 Scatter Chart | nv.models.scatterChart | | scatterPlusLineChart
-Stacked Area Chart | nv.models.stackedAreaChart | |
+Stacked Area Chart | [[nv.models.stackedAreaChart]] | |
 
 ##Model Components
 
