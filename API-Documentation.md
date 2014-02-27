@@ -134,4 +134,4 @@ Event parameters: An event object of the form:
 
 Emitted when double clicking on a data element (e.g.: a bar in the `discreteBar` component)
 
-Event parameters: See [[#wiki-event_elementClick]]
+Event parameters: See [[API-Documentation#wiki-event_elementClick]]
