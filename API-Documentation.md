@@ -129,3 +129,9 @@ Event parameters: An event object of the form:
   e:
 }
 ```
+
+### <a name="event_elementDblClick" href="API-Documentation#wiki-event_elementDblClick">#</a> <b>elementDblClick</b>
+
+Emitted when double clicking on a data element (e.g.: a bar in the `discreteBar` component)
+
+Event parameters: See [[#wiki-event_elementClick]]
