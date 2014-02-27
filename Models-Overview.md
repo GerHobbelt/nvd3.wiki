@@ -45,6 +45,7 @@ Discrete Bar | nv.models.discreteBar | |
 Historical Bar | nv.models.historicalBar | | May be deprecated in favour of multi bar with a single series
 Line | nv.models.line | |
 Multi Bar | nv.models.multiBar | |
+OHLC Bar | nv.models.ohlcBar | Open-High-Low-Close bar |
 Pie | nv.models.pie | |
 Scatter | nv.models.scatter | |
 Sparkline | nv.models.sparkline | |
