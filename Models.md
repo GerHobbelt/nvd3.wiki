@@ -39,14 +39,14 @@ Legend | nv.models.legend | | legendClick, legendDblclick, legendMouseover, lege
 
 Components that visualise data 
 
-Component | Object Name | Description | Comments
---------- | ----------- | ----------- | --------
-Discrete Bar | nv.models.discreteBar | |
-Historical Bar | nv.models.historicalBar | | May be deprecated in favour of multi bar with a single series
-Line | nv.models.line | |
-Multi Bar | nv.models.multiBar | |
-OHLC Bar | nv.models.ohlcBar | Open-High-Low-Close bar |
-Pie | nv.models.pie | |
-Scatter | nv.models.scatter | |
-Sparkline | nv.models.sparkline | |
-Stacked Area | nv.models.stackedArea | |
+Component | Object Name | Description | Events | Comments
+--------- | ----------- | ----------- | ------ | --------
+Discrete Bar | nv.models.discreteBar | | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
+Historical Bar | nv.models.historicalBar | | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout | May be deprecated in favour of multi bar with a single series
+Line | nv.models.line | | elementClick, elementMouseover, elementMouseout |
+Multi Bar | nv.models.multiBar | | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
+OHLC Bar | nv.models.ohlcBar | Open-High-Low-Close bar | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
+Pie | nv.models.pie | | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
+Scatter | nv.models.scatter | | elementClick, elementMouseover, elementMouseout |
+Sparkline | nv.models.sparkline | | | 
+Stacked Area | nv.models.stackedArea | | tooltipShow, tooltipHide, areaClick, areaMouseover, areaMouseout |
