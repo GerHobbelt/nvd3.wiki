@@ -116,22 +116,10 @@ The parameter passed will be an object representing the new state. The state obj
 
 Emitted when clicking on a data element (e.g.: a bar in the `discreteBar` component)
 
-Event parameters: An event object of the form:
-
-```
-{
-  value:
-  point:
-  series:
-  pos:
-  pointIndex:
-  seriesIndex:
-  e:
-}
-```
+* event parameters vary according to the component
 
 ### <a name="event_elementDblClick" href="API-Documentation#wiki-event_elementDblClick">#</a> <b>elementDblClick</b>
 
 Emitted when double clicking on a data element (e.g.: a bar in the `discreteBar` component)
 
-Event parameters: See [[elementClick|API-Documentation#wiki-event_elementClick]]
+* event parameters vary according to the component
