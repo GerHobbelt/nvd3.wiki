@@ -94,7 +94,7 @@ Charts and components of charts that emit events support the `chart.dispatch` at
 
 Different components emit different events (or none at all) depending upon the interactions that are appropriate. Events used within **nvd3.js** are listed below.
 
-### <a name="event_stateChange" hef="API-Documentation#wiki-stateChange">#</a> <b>stateChange</b>
+### <a name="event_stateChange" hef="API-Documentation#wiki-event_stateChange">#</a> <b>stateChange</b>
 
 Where a component holds state (e.g.: a series being enabled/disabled) and through interaction the state is changed, this event will fire. 
 
