@@ -6,8 +6,9 @@
 
 ##Model Components
 
-### Legend
-(being able to add a label would be nice)
+Component | Object Name | Description | Comments
+--------- | ----------- | ----------- | --------
+Legend | nv.models.legend | | (being able to add a label would be nice)
 
 ### Axis
 
