@@ -102,11 +102,30 @@ The parameter passed will be an object representing the new state. The state obj
 
 ### <a name="event_legendClick" href="API-Documentation#wiki-event_legendClick">#</a> <b>legendClick</b>
 
+* only used by `legend` component
+
 ### <a name="event_legendMouseover" href="API-Documentation#wiki-event_legendMouseover">#</a> <b>legendMouseover</b>
+
+* only used by `legend` component
 
 ### <a name="event_legendMouseout" href="API-Documentation#wiki-event_legendMouseout">#</a> <b>legendOut</b>
 
+* only used by `legend` component
 
+### <a name="event_elementClick" href="API-Documentation#wiki-event_elementClick">#</a> <b>elementClick</b>
 
+Emitted when clicking on a data element (e.g.: a bar in the `discreteBar` component)
 
+Event parameters: An event object of the form:
 
+```
+{
+  value:
+  point:
+  series:
+  pos:
+  pointIndex:
+  seriesIndex:
+  e:
+}
+```
