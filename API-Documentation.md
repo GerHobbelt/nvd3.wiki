@@ -84,4 +84,14 @@ Defines the width (or height in the case of `chart.height`) of the chart (withou
     chart.width(960)  
     chart.height(720)  
 
+## Events
+
+Key to modern data visualisation is not only the static visual representation, but also the ability to interact with the data. **nvd3.js** makes extensive use of **d3.js**'s `dispatch` event model, providing key entry points enabling interactive charts.
+
+### <a name="chart_dispatch" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>dispatch</b>
+
+Charts and components of charts that emit events support the `dispatch` attribute. This provides the necessary hook to enable developers to listen to the desired events.
+
+Different components emit different events (or none at all) depending upon the interactions that are appropriate. Events used within **nvd3.js** are listed below.
+
 
