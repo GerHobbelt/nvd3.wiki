@@ -1,8 +1,10 @@
-##Composite Models
+### Composite Models
 
-### Line Chart
-### Line+Bar Chart
-### Line+Bar with Focus Chart
+Component | Object Name | Description | Comments
+--------- | ----------- | ----------- | --------
+Line Chart | nv.models.lineChart | |
+Line+Bar Chart | nv.models.linePlusBarChart | |
+Line+Bar with focus Chart | nv.models.linePlusBarWithFocusChart | |
 
 ##Model Components
 
