@@ -88,10 +88,18 @@ Defines the width (or height in the case of `chart.height`) of the chart (withou
 
 Key to modern data visualisation is not only the static visual representation, but also the ability to interact with the data. **nvd3.js** makes extensive use of **d3.js**'s `dispatch` event model, providing key entry points enabling interactive charts.
 
-### <a name="chart_dispatch" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>dispatch</b>
+### <a name="chart_dispatch" href="API-Documentation#wiki-chart_dispatch">#</a> chart.<b>dispatch</b>
 
 Charts and components of charts that emit events support the `chart.dispatch` attribute. This provides the necessary hook to enable developers to listen to the desired events.
 
 Different components emit different events (or none at all) depending upon the interactions that are appropriate. Events used within **nvd3.js** are listed below.
+
+### <a name="event_stateChange" hef="API-Documentation#wiki-stateChange">#</a> <b>stateChange</b>
+
+Where a component holds state (e.g.: a series being enabled/disabled) and through interaction the state is changed, this event will fire. 
+
+The parameter passed will be an object representing the new state. The state object is specific to the emitting component.
+
+
 
 
