@@ -100,6 +100,13 @@ Where a component holds state (e.g.: a series being enabled/disabled) and throug
 
 The parameter passed will be an object representing the new state. The state object is specific to the emitting component.
 
+### <a name="event_legendClick" href="API-Documentation#wiki-event_legendClick">#</a> <b>legendClick</b>
+
+### <a name="event_legendMouseover" href="API-Documentation#wiki-event_legendMouseover">#</a> <b>legendMouseover</b>
+
+### <a name="event_legendMouseout" href="API-Documentation#wiki-event_legendMouseout">#</a> <b>legendOut</b>
+
+
 
 
 
