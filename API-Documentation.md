@@ -123,3 +123,15 @@ Emitted when clicking on a data element (e.g.: a bar in the `discreteBar` compon
 Emitted when double clicking on a data element (e.g.: a bar in the `discreteBar` component)
 
 * event parameters vary according to the component
+
+### <a name="event_elementMouseover" href="API-Documentation#wiki-event_elementMouseover">#</a> <b>elementMouseover</b>
+
+Emitted when mouse starts hovering over a data element (e.g.: a bar in the `discreteBar` component)
+
+* event parameters vary according to the component
+
+### <a name="event_elementMouseout" href="API-Documentation#wiki-event_elementMouseout">#</a> <b>elementMouseout</b>
+
+Emitted when mouse stops hovering over a data element (e.g.: a bar in the `discreteBar` component)
+
+* event parameters vary according to the component
