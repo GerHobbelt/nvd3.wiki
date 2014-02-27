@@ -5,7 +5,7 @@
 See [nvd3.org](http://nvd3.org) for graphical examples of the charts. 
 
 * [[Getting Started]]
-* [[Your First nvd3 Chart!|3. Sample chart (your first nvd3 chart!)]]
+* [[Your First nvd3 Chart!|Sample chart (your first nvd3 chart!)]]
 
 ##Reference
 
