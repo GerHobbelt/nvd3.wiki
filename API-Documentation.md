@@ -90,7 +90,7 @@ Key to modern data visualisation is not only the static visual representation, b
 
 ### <a name="chart_dispatch" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>dispatch</b>
 
-Charts and components of charts that emit events support the `dispatch` attribute. This provides the necessary hook to enable developers to listen to the desired events.
+Charts and components of charts that emit events support the `chart.dispatch` attribute. This provides the necessary hook to enable developers to listen to the desired events.
 
 Different components emit different events (or none at all) depending upon the interactions that are appropriate. Events used within **nvd3.js** are listed below.
 
