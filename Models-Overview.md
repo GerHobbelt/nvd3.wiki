@@ -15,13 +15,13 @@ Component | Object Name | Description | Related Combined Charts
 --------- | ----------- | ----------- | -----------------------
 Bullet Chart | nv.models.bulletChart | |
 Discrete Bar Chart | nv.models.discreteBarChart | |
-Historical Bar Chart | nv.models.historicalBarChart | |
+Historical Bar Chart | nv.models.historicalBarChart | | linePlusBarChart
 Line Chart | nv.models.lineChart | | cumulativeLineChart, linePlusBarChart, linePlusBarWithFocusChart, lineWithFisheye, lineWithFisheyeChart | lineWithFocusChart, scatterPlusLineChart
 Multi Bar Chart | nv.models.multiBarChart | | 
 Multi Bar Horizontal Chart | nv.models.multiBarHorizontalChart | |
 Multi Bar Time Series Chart | nv.models.multiBarTimeSeriesChart | |
 Pie Chart | nv.models.pie | |
-Scatter Chart | nv.models.scatterChart | |
+Scatter Chart | nv.models.scatterChart | | scatterPlusLineChart
 Stacked Area Chart | nv.models.stackedAreaChart | |
 
 ##Model Components
