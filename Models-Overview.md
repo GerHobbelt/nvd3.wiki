@@ -1,10 +1,28 @@
-### Composite Models
+If you take a pen and paper and draw a chart, you will find that even the simplest chart (for example a line chart), can be decomposed into separate components. In addition to the line representing the data, there are the x- and y-axes and possibly a legend.
 
-Component | Object Name | Description | Comments
---------- | ----------- | ----------- | --------
-Line Chart | nv.models.lineChart | |
-Line+Bar Chart | nv.models.linePlusBarChart | |
-Line+Bar with focus Chart | nv.models.linePlusBarWithFocusChart | |
+In the same way, nvd3.js charts are the result of composing a variety of basic components.
+
+This gives us a couple of benefits:
+
+1. We can ensure that charts are consistent: they all use the same basic components
+2. We have flexibility to create more complex charts: if you want a chart with a combination of chart types not supplied, the framework allows you to construct your own easily.
+
+### Charts
+
+nvd3.js comes with a variety of simple chart types as well as a selection of combined charts (e.g.: line + scatter). 
+
+Component | Object Name | Description | Related Combined Charts
+--------- | ----------- | ----------- | -----------------------
+Bullet Chart | nv.models.bulletChart | |
+Discrete Bar Chart | nv.models.discreteBarChart | |
+Historical Bar Chart | nv.models.historicalBarChart | |
+Line Chart | nv.models.lineChart | | cumulativeLineChart, linePlusBarChart, linePlusBarWithFocusChart, lineWithFisheye, lineWithFisheyeChart | lineWithFocusChart, scatterPlusLineChart
+Multi Bar Chart | nv.models.multiBarChart | | 
+Multi Bar Horizontal Chart | nv.models.multiBarHorizontalChart | |
+Multi Bar Time Series Chart | nv.models.multiBarTimeSeriesChart | |
+Pie Chart | nv.models.pie | |
+Scatter Chart | nv.models.scatterChart | |
+Stacked Area Chart | nv.models.stackedAreaChart | |
 
 ##Model Components
 
@@ -31,4 +49,3 @@ Pie | nv.models.pie | |
 Scatter | nv.models.scatter | |
 Sparkline | nv.models.sparkline | |
 Stacked Area | nv.models.stackedArea | |
-
