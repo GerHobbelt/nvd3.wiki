@@ -30,10 +30,10 @@ Stacked Area Chart | [[nv.models.stackedAreaChart]] | |
 
 Components common to a variety of chart types that establish the basic skeleton of a chart.
 
-Component | Object Name | Description | Comments
---------- | ----------- | ----------- | --------
-Axis | nv.models.axis | |
-Legend | nv.models.legend | | (being able to add a label would be nice)
+Component | Object Name | Description | Events | Comments
+--------- | ----------- | ----------- | ------ | --------
+Axis | nv.models.axis | | |
+Legend | nv.models.legend | | legendClick, legendDblclick, legendMouseover, legendMouseout, stateChange | (being able to add a label would be nice)
 
 ### Data Visualisations
 
