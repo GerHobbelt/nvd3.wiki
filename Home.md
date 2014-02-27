@@ -10,4 +10,4 @@ See [nvd3.org](http://nvd3.org) for graphical examples of the charts.
 ##Reference
 
 * [[API Documentation]]
-* [[Models Overview]]
+* [[Models]]
