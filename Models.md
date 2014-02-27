@@ -1,6 +1,6 @@
 If you take a pen and paper and draw a chart, you will find that even the simplest chart (for example a line chart), can be decomposed into separate components. In addition to the line representing the data, there are the x- and y-axes and possibly a legend.
 
-In the same way, nvd3.js charts are the result of composing a variety of basic components.
+In the same way, **nvd3.js** charts are the result of composing a variety of basic components.
 
 This gives us a couple of benefits:
 
@@ -9,7 +9,7 @@ This gives us a couple of benefits:
 
 ### Charts
 
-nvd3.js comes with a variety of simple chart types as well as a selection of combined charts (e.g.: line + scatter). 
+**nvd3.js** comes with a variety of simple chart types as well as a selection of combined charts (e.g.: line + scatter). 
 
 Component | Object Name | Description | Related Combined Charts
 --------- | ----------- | ----------- | -----------------------
