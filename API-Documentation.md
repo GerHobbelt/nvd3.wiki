@@ -8,7 +8,7 @@
 
 * [nv.utils.windowResize](nv.utils.windowResize)
 
-### nv.models
+### [[nv.models|Models]]
 
 <!-- * [nv.models.tooltip](nv.models.tooltip)
 * [nv.models.axis](nv.models.axis)
