@@ -41,7 +41,7 @@ Components that visualise data
 
 Component | Object Name | Events | Comments
 --------- | ----------- | ------ | --------
-Discrete Bar | nv.models.discreteBar | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
+Discrete Bar | [[nv.models.discreteBar]] | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
 Historical Bar | nv.models.historicalBar | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout | May be deprecated in favour of multi bar with a single series
 Line | nv.models.line | elementClick, elementMouseover, elementMouseout |
 Multi Bar | nv.models.multiBar | chartClick, elementClick, elementDblClick, elementMouseover, elementMouseout |
