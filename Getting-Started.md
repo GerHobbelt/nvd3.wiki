@@ -1,6 +1,6 @@
 ##NVD3 Installation
 
-Download nv.d3.js and src/nv.d3.css.  You will also need the D3.js library, so download that from http://d3js.org/ or lib/d3.v3.js.
+Download nv.d3.js and src/nv.d3.css.  You will also need the D3.js library. Use the version in lib/d3.v3.js.
 
 *  Include d3.v3.js.
 *  Include nv.d3.js (development version) or nv.d3.min.js (minified version) in your HTML source file.
@@ -21,4 +21,4 @@ https://github.com/areski/django-nvd3
 R package version available:  
 http://ramnathv.github.io/rCharts/r2js/
 
-[Next: Your first chart](3.-Sample-chart-(your-first-nvd3-chart!\))
+[Next: Your first chart](Sample chart (your first nvd3 chart!))
