@@ -33,7 +33,7 @@ Components common to a variety of chart types that establish the basic skeleton 
 Component | Object Name | Events | Comments
 --------- | ----------- | ------ | --------
 Axis | nv.models.axis | |
-Legend | nv.models.legend | legendClick, legendDblclick, legendMouseover, legendMouseout, stateChange | (being able to add a label would be nice)
+Legend | [[nv.models.legend]] | legendClick, legendDblclick, legendMouseover, legendMouseout, stateChange | (being able to add a label would be nice)
 
 ### Data Visualisations
 
