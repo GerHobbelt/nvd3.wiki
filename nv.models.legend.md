@@ -23,8 +23,10 @@ A legend consisting of legend labels presented alongside a colored bullet. The b
 
 ## Events
 
-### mouseover
-### mouseout
-### click
-### dblclick
+### legendClick
+### legendDblclick
+### legendMouseover
+### legendMouseout
+### stateChange
+
 
