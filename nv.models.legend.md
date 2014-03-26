@@ -4,6 +4,12 @@ A legend consisting of legend labels presented alongside a colored bullet. The b
 * double-clicking a bullet, will turn all the others off
 * optionally act as a radio button (only one selected)
 
+## Data
+
+Assumes data of the form: 
+
+[ { key: '....' } ]
+
 ## Attributes
 
 ### chart.dispatch
