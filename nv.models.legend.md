@@ -4,6 +4,23 @@ A legend consisting of legend labels presented alongside a colored bullet. The b
 * double-clicking a bullet, will turn all the others off
 * optionally act as a radio button (only one selected)
 
+## Attributes
+
+### chart.dispatch
+### chart.options
+
+## Methods
+
+### chart.margin
+### chart.width
+### chart.height
+### chart.key
+### chart.color
+### chart.align
+### chart.rightAlign
+### chart.updateState
+### chart.radioButtonMode
+
 ## Events
 
 ### mouseover
