@@ -76,6 +76,14 @@ Accepts a boolean `true` or `false` value. Shows or hides values and tick marks 
 ### <a name="chart_showYAxis" href="API-Documentation#wiki-chart_showYAxis">#</a> chart.<b>showYAxis</b>( true | false )
 
 Accepts a boolean `true` or `false` value. Shows or hides values and tick marks along the _Y_ or vertical axis.
+
+### <a name="chart_width" href="API-Documentation#wiki-chart_xaxis">#</a> chart.<b>xAxis</b>( value )
+
+Defines x-axis options.
+
+### <a name="chart_width" href="API-Documentation#wiki-chart_yaxis">#</a> chart.<b>yAxis</b>( value )
+
+Defines y-axis options.
  
 ### <a name="chart_width" href="API-Documentation#wiki-chart_width">#</a> chart.<b>width</b>( value )
 
