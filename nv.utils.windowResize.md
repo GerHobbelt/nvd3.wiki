@@ -1,7 +1,9 @@
-nv.utils.<b>windowResize</b>( callback() )
+nv.utils.<b>windowResize</b>( callback )
 
-Executes the callback after the browser window has been resized
+**callback**  
+**Type**: Function()  
+**Description**: A function to execute each time the window is resized.
 
 ```javascript
-nv.utils.windowResize(function(){ chart.update(); }); //Redraw chart when window resized
+nv.utils.windowResize(function(){ chart.update(); });
 ```
